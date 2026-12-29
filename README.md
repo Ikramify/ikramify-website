@@ -17,8 +17,8 @@ Shared assets live in `assets/styles.css` and `assets/app.js`. Brand logo: `logo
 
 ## Features
 
-- Professional flat navy + gold + cream design, Fraunces display + Inter body type
-- Animated hero canvas (soft orbs + connected nodes), scroll-reveal animations, animated counters
+- Clean white human-made design, blue #0056D2 primary, IkramiFy navy/gold logo, Inter type
+- Search-style hero, category chips, course-card style services and projects, trusted strip, FAQ
 - Fully responsive with mobile hamburger navigation, sticky header, scroll progress and back-to-top
 - Accessible: skip link, focus states, ARIA labels, `prefers-reduced-motion` support
 - Contact form submits directly (no visitor login) via FlowForm to `ikramifystudio@gmail.com`, with an 8-second timeout and a WhatsApp fallback that prefills the full enquiry
