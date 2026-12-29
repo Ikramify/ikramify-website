@@ -35,13 +35,12 @@ h3{font-size:18px;margin:0 0 8px}.lead{font-size:19px;color:#3f4750;margin:0 0 2
 .chips a{border:1px solid #c9d4e0;color:#1f1f1f;border-radius:20px;padding:6px 14px;background:#fff}
 .chips a:hover{border-color:#0056d2;color:#0056d2;text-decoration:none}.chips.big a{padding:9px 18px;font-size:15px}
 .hero-note{color:#5b6572;font-size:14px;margin-top:22px}
-.hero-panel{border:1px solid #e5e7eb;border-radius:8px;padding:8px 24px 16px}
-.panel-title{font-weight:700;color:#0e1e42;border-bottom:1px solid #e5e7eb;padding:16px 0 12px;margin:0}
-.hero-panel a{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid #eef1f4;color:#1f1f1f}
-.hero-panel a:last-child{border-bottom:0}.hero-panel b{color:#0056d2;min-width:104px}
-.hero-panel span{flex:1;color:#3f4750;font-size:15px}
-.hero-panel em{font-style:normal;color:#128c4a;font-weight:600;font-size:14px}
-.hero-panel a:hover{text-decoration:none}.hero-panel a:hover b{text-decoration:underline}
+.ceo-card{margin:0;width:100%;max-width:460px;justify-self:end;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden}
+.ceo-card img{display:block;width:100%;height:auto;aspect-ratio:4/4.35;object-fit:cover;object-position:68% 18%}
+.ceo-card figcaption{padding:18px 22px 20px;border-top:3px solid #0056d2}
+.ceo-eyebrow{display:block;color:#0056d2;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.ceo-card figcaption strong{display:block;color:#0e1e42;font-size:23px;line-height:1.25;letter-spacing:-.01em}
+.ceo-card figcaption span:last-child{display:block;color:#5b6572;font-size:15px;margin-top:2px}
 .trust{background:#f7f9fb;border-top:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb;padding:28px 0;text-align:center}
 .trust p{margin:0 0 14px;color:#3f4750}
 .trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;font-weight:700;font-size:19px;color:#5b6572}
@@ -103,11 +102,14 @@ a.contact-item:hover{border-color:#0056d2;text-decoration:none}
 .footer h3{font-size:15px;color:#0e1e42;margin-bottom:4px}.footer nav a{color:#3f4750;font-size:15px}
 .foot-base{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid #e5e7eb;padding-top:20px;padding-bottom:24px;color:#5b6572;font-size:14px}
 @media(max-width:1020px){.head-search{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+.hero-grid{gap:40px}.ceo-card{justify-self:start;max-width:520px}
 .grid3{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.explore{display:none}.burger{display:block}
 .nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid #e5e7eb;flex-direction:column;align-items:flex-start;padding:18px 24px;gap:16px}
 .nav.open{display:flex}h1{font-size:34px}h2{font-size:25px}.hero{padding:40px 0}
 .grid3,.steps{grid-template-columns:1fr}.sec-head,.cta-in{flex-direction:column;align-items:flex-start}
-.form-card .row{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}.hero-panel b{min-width:84px}}
+.form-card .row{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}
+.ceo-card{max-width:100%}.ceo-card img{aspect-ratio:4/4.6;object-position:66% 12%}
+.ceo-card figcaption{padding:16px 18px 18px}.ceo-card figcaption strong{font-size:21px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.header,.cta,.footer nav,.burger{display:none}body{font-size:12pt}}
