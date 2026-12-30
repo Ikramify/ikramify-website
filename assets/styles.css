@@ -372,3 +372,6 @@ a,button,input,select,textarea{min-height:44px}
 .slide{grid-template-columns:1fr}.slide-art{padding:28px}.slide-art img{width:170px}.slide-body{padding:26px}
 .cert-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.carousel-track,.dash{transition:none}.scene:hover .dash{transform:rotateY(-9deg) rotateX(4deg)}html{scroll-behavior:auto}}
+
+/* carousel github fix */
+.carousel .ed-btn-ghost,.product-carousel .ed-btn-ghost{color:#0E1E42;border-color:#c7d2e0;background:#fff}
