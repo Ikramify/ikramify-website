@@ -375,3 +375,8 @@ a,button,input,select,textarea{min-height:44px}
 
 /* carousel github fix */
 .carousel .ed-btn-ghost,.product-carousel .ed-btn-ghost{color:#0E1E42;border-color:#c7d2e0;background:#fff}
+
+.ed-btn-ghost{color:#0E1E42!important}
+
+.btn-outline{color:#0056D2!important;background:#fff!important;border:1px solid #0056D2!important}
+.ed-cta .ed-btn-ghost{color:#fff!important}
