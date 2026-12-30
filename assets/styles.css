@@ -284,3 +284,40 @@ a.contact-item:hover{border-color:#0056d2;text-decoration:none}
 .ed-service,.ed-arrow,.ed-product,.ed-product-art img,.ed-process li,.ed-trust-row a,.ed-btn-gold,.ed-btn-ghost,.ed-textlink span{transition:none}
 .ed-product:hover,.ed-process li:hover,.ed-trust-row a:hover,.ed-btn-gold:hover,.ed-btn-ghost:hover{transform:none}
 }
+
+/* Premium UI/UX refinement v8 — Coursera blue/white/navy preserved */
+:root{--blue:#0056D2;--navy:#0E1E42;--ink:#1F1F1F;--muted:#5B6572;--line:#D9E2EC;--radius:14px}
+html{scroll-behavior:smooth}body{overflow-x:hidden;color:var(--ink);line-height:1.65}
+img{max-width:100%;height:auto}
+a,button,input,select,textarea{min-height:44px}
+:focus-visible{outline:3px solid #7FB3F0;outline-offset:3px;border-radius:6px}
+.header{box-shadow:0 1px 0 var(--line),0 8px 24px rgba(14,30,66,.05)}
+.nav a{padding:10px 12px;border-radius:8px}.nav a:hover{background:#EEF4FC;color:var(--blue)}
+.btn{border-radius:10px;font-weight:700;box-shadow:0 6px 16px rgba(0,86,210,.14);transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(0,86,210,.18)}
+.hero2 h1{max-width:880px;margin-inline:auto;letter-spacing:-.035em;line-height:1.05}
+.hero2 .sub{max-width:720px;margin-inline:auto;color:var(--muted);font-size:1.13rem}
+.hero2 .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.stats-in,.ed-stats-in{gap:18px}.stat,.ed-stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 8px 24px rgba(14,30,66,.05)}
+.ed-product,.card,.price,.form-card,.contact-item{border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(14,30,66,.06)}
+.ed-products{align-items:stretch}.ed-product{display:flex;flex-direction:column;height:100%}.ed-product-body{display:flex;flex-direction:column;flex:1}.ed-links{margin-top:auto;padding-top:16px}.ed-links a{font-weight:700}
+.svc-icon{display:inline-grid;place-items:center;width:38px;height:38px;margin-right:12px;border-radius:10px;background:#EEF4FC;color:var(--blue);font-size:.82rem;vertical-align:middle}
+.ed-service{min-height:96px}.ed-service:hover .svc-icon{background:#fff}
+.price{position:relative;padding-top:34px}.price.featured{border:2px solid var(--blue);box-shadow:0 18px 40px rgba(0,86,210,.14);transform:translateY(-8px)}
+.price .badge{background:var(--blue);color:#fff;border-radius:999px;padding:5px 12px}
+.form-card input,.form-card select,.form-card textarea{width:100%;border:1.5px solid #B9C6D6;border-radius:10px;padding:13px 14px;font-size:16px;background:#fff}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{border-color:var(--blue);outline:3px solid #D6E7FB}
+.ed-process li{border-top:3px solid var(--blue);background:#F8FAFD;border-radius:0 0 14px 14px;padding:22px}
+@media(max-width:1020px){.head-search{display:none}.price.featured{transform:none}}
+@media(max-width:760px){
+ .header-in{gap:10px}.explore{display:none}.brand span{font-size:1.05rem}
+ .burger{margin-left:auto;width:46px;height:46px;border:1px solid var(--line);border-radius:10px;background:#fff}
+ .nav{position:absolute;top:100%;left:16px;right:16px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 44px rgba(14,30,66,.16);padding:14px;flex-direction:column;align-items:stretch}
+ .nav a{display:flex;align-items:center;min-height:48px}.nav .btn{justify-content:center;margin-top:6px}
+ .hero2{padding-top:34px}.hero2 h1{font-size:clamp(2rem,10vw,2.7rem)}.hero2 .sub{font-size:1rem}
+ .hero2 .actions .btn{flex:1 1 100%;justify-content:center}
+ .tilt-row{gap:14px}.stats-in,.ed-stats-in{grid-template-columns:1fr 1fr}
+ .ed-title{font-size:2.15rem}.ed-service{padding:20px 6px}.ed-tags{display:none}
+ .foot-grid{gap:28px}input,select,textarea{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
